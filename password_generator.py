@@ -9,3 +9,13 @@ def generate_password():
     except ValueError:
         messagebox.showerror("Error", "Enter a valid number!")
         return
+
+    characters = ""
+    if var_upper.get():
+        characters += string.ascii_uppercase
+    if var_lower.get():
+        characters += string.ascii_lowercase
+    if var_numbers.get():
+        characters += string.digits
+    if var_symbols.get():
+        characters += string.punctuation
