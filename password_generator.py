@@ -19,3 +19,7 @@ def generate_password():
         characters += string.digits
     if var_symbols.get():
         characters += string.punctuation
+
+    if not characters:
+        messagebox.showwarning("Error", "Select at least one option!")
+        return
