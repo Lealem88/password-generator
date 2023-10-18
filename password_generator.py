@@ -23,3 +23,6 @@ def generate_password():
     if not characters:
         messagebox.showwarning("Error", "Select at least one option!")
         return
+
+    password = ''.join(random.choice(characters) for _ in range(length))
+    result_var.set(password)
