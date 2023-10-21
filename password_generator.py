@@ -32,3 +32,9 @@ def generate_password():
 
 def reset_button(*args):
     generate_btn.config(text="Generate Password")
+
+def copy_to_clipboard():
+    root.clipboard_clear()
+    root.clipboard_append(result_var.get())
+    root.update()
+    messagebox.showinfo("Copied", "Password copied to clipboard!")
