@@ -29,3 +29,6 @@ def generate_password():
 
     # Change button text after generating
     generate_btn.config(text="Regenerate Password")
+
+def reset_button(*args):
+    generate_btn.config(text="Generate Password")
