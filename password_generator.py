@@ -38,3 +38,8 @@ def copy_to_clipboard():
     root.clipboard_append(result_var.get())
     root.update()
     messagebox.showinfo("Copied", "Password copied to clipboard!")
+
+# Window
+root = tk.Tk()
+root.title("Password Generator")
+root.geometry("350x300")
