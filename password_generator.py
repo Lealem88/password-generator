@@ -43,3 +43,10 @@ def copy_to_clipboard():
 root = tk.Tk()
 root.title("Password Generator")
 root.geometry("350x300")
+
+# Variables
+result_var = tk.StringVar()
+var_upper = tk.BooleanVar(value=True)
+var_lower = tk.BooleanVar(value=True)
+var_numbers = tk.BooleanVar(value=True)
+var_symbols = tk.BooleanVar(value=False)
