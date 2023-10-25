@@ -50,3 +50,9 @@ var_upper = tk.BooleanVar(value=True)
 var_lower = tk.BooleanVar(value=True)
 var_numbers = tk.BooleanVar(value=True)
 var_symbols = tk.BooleanVar(value=False)
+
+# UI Elements
+tk.Label(root, text="Password Length:").pack()
+length_entry = tk.Entry(root)
+length_entry.insert(0, "12")
+length_entry.pack()
