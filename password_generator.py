@@ -56,3 +56,6 @@ tk.Label(root, text="Password Length:").pack()
 length_entry = tk.Entry(root)
 length_entry.insert(0, "12")
 length_entry.pack()
+
+# Detect typing changes
+length_entry.bind("<KeyRelease>", reset_button)
