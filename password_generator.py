@@ -64,3 +64,6 @@ tk.Checkbutton(root, text="Uppercase", variable=var_upper, command=reset_button)
 tk.Checkbutton(root, text="Lowercase", variable=var_lower, command=reset_button).pack()
 tk.Checkbutton(root, text="Numbers", variable=var_numbers, command=reset_button).pack()
 tk.Checkbutton(root, text="Symbols", variable=var_symbols, command=reset_button).pack()
+
+generate_btn = tk.Button(root, text="Generate Password", command=generate_password)
+generate_btn.pack(pady=10)
