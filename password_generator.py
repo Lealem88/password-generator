@@ -69,3 +69,7 @@ generate_btn = tk.Button(root, text="Generate Password", command=generate_passwo
 generate_btn.pack(pady=10)
 
 tk.Entry(root, textvariable=result_var, width=30).pack()
+
+tk.Button(root, text="Copy", command=copy_to_clipboard).pack(pady=5)
+
+root.mainloop()
