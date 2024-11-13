@@ -10,7 +10,7 @@ def generate_password():
         messagebox.showerror("Error", "Enter a valid number!")
         return
 
-    characters = ""
+    characters = ""  # Build charset
     if var_upper.get():
         characters += string.ascii_uppercase
     if var_lower.get():
