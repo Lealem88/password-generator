@@ -72,4 +72,5 @@ tk.Entry(root, textvariable=result_var, width=30).pack()
 
 tk.Button(root, text="Copy", command=copy_to_clipboard).pack(pady=5)
 
+length_entry.focus()
 root.mainloop()
