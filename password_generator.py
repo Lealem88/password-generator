@@ -43,6 +43,7 @@ def copy_to_clipboard():
 root = tk.Tk()
 root.title("Password Generator")
 root.geometry("350x300")
+root.resizable(False, False)
 
 # Variables
 result_var = tk.StringVar()
