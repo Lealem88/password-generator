@@ -41,7 +41,7 @@ def copy_to_clipboard():
 
 # Window
 root = tk.Tk()
-root.title("Password Generator")
+root.title("Password Generator v2")
 root.geometry("350x300")
 root.resizable(False, False)
 
