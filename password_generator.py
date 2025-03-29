@@ -7,7 +7,7 @@ def generate_password():
     try:
         length = int(length_entry.get())
     except ValueError:
-        messagebox.showerror("Error", "Enter a valid number!")
+        messagebox.showerror("Error", "Please enter a valid number.")
         return
 
     characters = ""  # Build charset
