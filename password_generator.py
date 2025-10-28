@@ -21,7 +21,7 @@ def generate_password():
         characters += string.punctuation
 
     if not characters:
-        messagebox.showwarning("Error", "Select at least one option!")
+        messagebox.showwarning("Error", "Please select at least one character type.")
         return
 
     password = ''.join(random.choice(characters) for _ in range(length))
