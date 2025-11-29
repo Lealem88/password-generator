@@ -37,7 +37,7 @@ def copy_to_clipboard():
     root.clipboard_clear()
     root.clipboard_append(result_var.get())
     root.update()
-    messagebox.showinfo("Copied", "Password copied to clipboard!")
+    messagebox.showinfo("Copied", "Password copied to clipboard successfully!")
 
 # Window
 root = tk.Tk()
