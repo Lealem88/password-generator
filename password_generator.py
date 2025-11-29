@@ -27,7 +27,7 @@ def generate_password():
     password = ''.join(random.choice(characters) for _ in range(length))
     result_var.set(password)
 
-    # Change button text after generating
+    # Update button label to indicate regeneration is possible
     generate_btn.config(text="Regenerate Password")
 
 def reset_button(*args):
