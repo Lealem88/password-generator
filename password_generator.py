@@ -7,10 +7,10 @@ def generate_password():
     try:
         length = int(length_entry.get())
     except ValueError:
-        messagebox.showerror("Error", "Please enter a valid number.")
+        messagebox.showerror("Error", "Enter a valid number!")
         return
 
-    characters = ""  # Build charset
+    characters = ""
     if var_upper.get():
         characters += string.ascii_uppercase
     if var_lower.get():
@@ -21,13 +21,13 @@ def generate_password():
         characters += string.punctuation
 
     if not characters:
-        messagebox.showwarning("Error", "Please select at least one character type.")
+        messagebox.showwarning("Error", "Select at least one option!")
         return
 
     password = ''.join(random.choice(characters) for _ in range(length))
     result_var.set(password)
 
-    # Update button label to indicate regeneration is possible
+    # Change button text after generating
     generate_btn.config(text="Regenerate Password")
 
 def reset_button(*args):
@@ -37,13 +37,12 @@ def copy_to_clipboard():
     root.clipboard_clear()
     root.clipboard_append(result_var.get())
     root.update()
-    messagebox.showinfo("Copied", "Password copied to clipboard successfully!")
+    messagebox.showinfo("Copied", "Password copied to clipboard!")
 
 # Window
 root = tk.Tk()
 root.title("Password Generator")
 root.geometry("350x300")
-root.resizable(False, False)
 
 # Variables
 result_var = tk.StringVar()
@@ -73,5 +72,4 @@ tk.Entry(root, textvariable=result_var, width=30).pack()
 
 tk.Button(root, text="Copy", command=copy_to_clipboard).pack(pady=5)
 
-length_entry.focus()
 root.mainloop()
